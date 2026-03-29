@@ -1,0 +1,9 @@
+2025-01-15 10:23:41 | INFO     | bot.logging_config | ============================================================
+2025-01-15 10:23:41 | INFO     | bot.logging_config | Trading Bot started
+2025-01-15 10:23:41 | INFO     | bot.logging_config | Request  symbol=BTCUSDT  side=BUY  type=MARKET  qty=0.001  price=None  stop=None
+2025-01-15 10:23:41 | INFO     | bot.client | Initialising Binance Futures Testnet client …
+2025-01-15 10:23:42 | INFO     | bot.client | Client ready  |  base_url=https://testnet.binancefuture.com
+2025-01-15 10:23:42 | INFO     | bot.orders | Sending order request  |  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'quantity': 0.001, 'type': 'MARKET'}
+2025-01-15 10:23:43 | INFO     | bot.orders | Order accepted  |  orderId=3928475610  status=FILLED  executedQty=0.001  avgPrice=42815.30
+2025-01-15 10:23:43 | INFO     | __main__ | Order placed successfully  |  orderId=3928475610
+2025-01-15 10:23:43 | INFO     | __main__ | ============================================================
